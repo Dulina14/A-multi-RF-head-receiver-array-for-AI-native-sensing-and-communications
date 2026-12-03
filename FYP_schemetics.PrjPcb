@@ -39,7 +39,7 @@ LogFolderPath=
 ManagedProjectGUID=
 IncludeDesignInRelease=0
 CrossRefSheetStyle=1
-CrossRefLocationStyle=1
+CrossRefLocationStyle=2
 CrossRefPorts=3
 CrossRefCrossSheets=1
 CrossRefSheetEntries=0
@@ -188,6 +188,23 @@ GenerateClassCluster=0
 DocumentUniqueId=EWNRWZCI
 
 [Document9]
+DocumentPath=INTER_ST_FILTERS_DEMOD.SchDoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=OJZXKDWZ
+
+[Document10]
 DocumentPath=IF_FILTER_AMP.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -203,23 +220,6 @@ ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=FTKUDXIA
-
-[Document10]
-DocumentPath=ADC_DRIVER.SchDoc
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=0
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=AQJFJRQQ
 
 [Document11]
 DocumentPath=ADC.SchDoc
@@ -239,23 +239,6 @@ GenerateClassCluster=0
 DocumentUniqueId=AEGAKKBF
 
 [Document12]
-DocumentPath=RF_CONNECT.SchDoc
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=0
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=IJLKNGMT
-
-[Document13]
 DocumentPath=DIGITAL_CONNECT.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -272,7 +255,75 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=DLCARWIW
 
+[Document13]
+DocumentPath=POWER.SchDoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=NDECJCVF
+
 [Document14]
+DocumentPath=3V3_LDO.SchDoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=IJLKNGMT
+
+[Document15]
+DocumentPath=5V_LDO.SchDoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=AQJFJRQQ
+
+[Document16]
+DocumentPath=3V3_LDO_DGI.SchDoc_.SchDoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=NBPWLEJV
+
+[Document17]
 DocumentPath=FYP_schemetics.BomDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -289,7 +340,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
 
-[Document15]
+[Document18]
 DocumentPath=FYP_schemetics.OutJob
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -305,6 +356,74 @@ ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
+
+[Document19]
+DocumentPath=Schlib2.SchLib
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=IADQAUDM
+
+[Document20]
+DocumentPath=PcbLib2.PcbLib
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=NUUUMEDB
+
+[Document21]
+DocumentPath=Schlib3.SchLib
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=NAIPUXUB
+
+[Document22]
+DocumentPath=PcbLib3.PcbLib
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=QCRKHSCC
 
 [Configuration1]
 Name=Sources
@@ -1362,10 +1481,16 @@ NetClassManualEnabled=1
 NetClassSeparateForBusSections=0
 
 [LibraryUpdateOptions]
-SelectedOnly=0
+SelectedOnly=1
 UpdateVariants=1
 UpdateToLatestRevision=1
 PartTypes=0
+ComponentLibIdentifierKind0=Library Name Only
+ComponentLibraryIdentifier0=Altium Content Vault
+ComponentDesignItemID0=CMP-09138-000039-1
+ComponentSymbolReference0=9e91498019269cafbf75b12502c5d23
+ComponentUpdate0=1
+ComponentIsDeviceSheet0=0
 FullReplace=1
 UpdateDesignatorLock=1
 UpdatePartIDLock=1
@@ -1379,6 +1504,77 @@ RemoveParameters=0
 AddModels=1
 RemoveModels=1
 UpdateCurrentModels=1
+ParameterName0=Accuracy
+ParameterUpdate0=1
+ParameterName1=Comment
+ParameterUpdate1=1
+ParameterName2=Component Kind
+ParameterUpdate2=1
+ParameterName3=Contact Plating
+ParameterUpdate3=1
+ParameterName4=Description
+ParameterUpdate4=1
+ParameterName5=Dropout Voltage
+ParameterUpdate5=1
+ParameterName6=Lead Free
+ParameterUpdate6=1
+ParameterName7=Library Reference
+ParameterUpdate7=1
+ParameterName8=Max Input Voltage
+ParameterUpdate8=1
+ParameterName9=Max Operating Temperature
+ParameterUpdate9=1
+ParameterName10=Max Output Current
+ParameterUpdate10=1
+ParameterName11=Max Output Voltage
+ParameterUpdate11=1
+ParameterName12=Min Current Limit
+ParameterUpdate12=1
+ParameterName13=Min Input Voltage
+ParameterUpdate13=1
+ParameterName14=Min Operating Temperature
+ParameterUpdate14=1
+ParameterName15=Min Output Voltage
+ParameterUpdate15=1
+ParameterName16=Mount
+ParameterUpdate16=1
+ParameterName17=Number of Outputs
+ParameterUpdate17=1
+ParameterName18=Number of Pins
+ParameterUpdate18=1
+ParameterName19=Number of Regulators
+ParameterUpdate19=1
+ParameterName20=Operating Supply Current
+ParameterUpdate20=1
+ParameterName21=Output Current
+ParameterUpdate21=1
+ParameterName22=Output Type
+ParameterUpdate22=1
+ParameterName23=Output Voltage
+ParameterUpdate23=1
+ParameterName24=Package Quantity
+ParameterUpdate24=1
+ParameterName25=Packaging
+ParameterUpdate25=1
+ParameterName26=Polarity
+ParameterUpdate26=1
+ParameterName27=Power Supply Rejection Ratio (PSRR)
+ParameterUpdate27=1
+ParameterName28=Quiescent Current
+ParameterUpdate28=1
+ParameterName29=RoHS Compliant
+ParameterUpdate29=1
+ModelTypeGroup0=PCBLIB
+ModelTypeUpdate0=1
+ModelType0=PCBLIB
+ModelName0=FP-CP-8-11-IPC_A
+ModelUpdate0=1
+ModelType1=PCBLIB
+ModelName1=FP-CP-8-11-IPC_B
+ModelUpdate1=1
+ModelType2=PCBLIB
+ModelName2=FP-CP-8-11-IPC_C
+ModelUpdate2=1
 
 [DatabaseUpdateOptions]
 SelectedOnly=0
@@ -1393,6 +1589,8 @@ ComparisonOptions2=Kind=Component Class|MinPercent=75|MinMatch=3|ShowMatch=0|Use
 ComparisonOptions3=Kind=Rule|MinPercent=75|MinMatch=3|ShowMatch=0|UseName=-1|InclAllRules=0
 ComparisonOptions4=Kind=Differential Pair|MinPercent=50|MinMatch=1|ShowMatch=0|UseName=0|InclAllRules=0
 ComparisonOptions5=Kind=Structure Class|MinPercent=75|MinMatch=3|ShowMatch=0|UseName=-1|InclAllRules=0
+ComparisonOptions6=Kind=xSignal|MinPercent=75|MinMatch=3|ShowMatch=0|UseName=-1|InclAllRules=0
+ComparisonOptions7=Kind=xSignal Class|MinPercent=75|MinMatch=3|ShowMatch=0|UseName=-1|InclAllRules=0
 
 [SmartPDF]
 PageOptions=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=Letter|PaperIndex=1
