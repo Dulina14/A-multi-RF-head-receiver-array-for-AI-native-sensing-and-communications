@@ -306,6 +306,10 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
 
+[DiffPairSuffix1]
+Positive=_+A
+Negative=_-A
+
 [Configuration1]
 Name=Sources
 ParameterCount=0
