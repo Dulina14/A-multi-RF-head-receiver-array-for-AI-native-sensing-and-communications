@@ -52,6 +52,23 @@ PrefsVaultGUID=
 PrefsRevisionGUID=
 
 [Document1]
+DocumentPath=BLOCK_DIAG.SchDoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=NVLJZSIG
+
+[Document2]
 DocumentPath=LNA_6_GHz.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -68,7 +85,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=QRHWPJHA
 
-[Document2]
+[Document3]
 DocumentPath=Schlib1.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -85,7 +102,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=MHTRZSDC
 
-[Document3]
+[Document4]
 DocumentPath=PcbLib1.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -102,7 +119,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=ARSYAYCI
 
-[Document4]
+[Document5]
 DocumentPath=LNA_6_GHz_2.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -119,7 +136,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=VZLJZBRP
 
-[Document5]
+[Document6]
 DocumentPath=LNA_0.8_1.6_GHz.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -136,7 +153,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=RDRINTTV
 
-[Document6]
+[Document7]
 DocumentPath=LNA_1_3_GHz.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -153,7 +170,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=WRNVMRDB
 
-[Document7]
+[Document8]
 DocumentPath=RF_SWITCH.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -170,7 +187,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=MLYWBUJK
 
-[Document8]
+[Document9]
 DocumentPath=IQ_DEMOD.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -187,7 +204,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=FCICYQPG
 
-[Document9]
+[Document10]
 DocumentPath=INTER_ST_FILTERS_DEMOD.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -204,7 +221,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=OJZXKDWZ
 
-[Document10]
+[Document11]
 DocumentPath=DEMOD_FILTERS.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -221,7 +238,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=EWNRWZCI
 
-[Document11]
+[Document12]
 DocumentPath=IF_FILTER_AMP.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -238,7 +255,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=FTKUDXIA
 
-[Document12]
+[Document13]
 DocumentPath=POWER.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -255,7 +272,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=NDECJCVF
 
-[Document13]
+[Document14]
 DocumentPath=3V3_LDO.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -272,7 +289,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=IJLKNGMT
 
-[Document14]
+[Document15]
 DocumentPath=5V_LDO.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -289,7 +306,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=AQJFJRQQ
 
-[Document15]
+[Document16]
 DocumentPath=3V3_LDO_DGI.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -306,7 +323,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=NBPWLEJV
 
-[Document16]
+[Document17]
 DocumentPath=PLL_Sche.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -323,7 +340,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=MXWBQMND
 
-[Document17]
+[Document18]
 DocumentPath=ADC.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -340,7 +357,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=AEGAKKBF
 
-[Document18]
+[Document19]
 DocumentPath=DIGITAL_CONNECT.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -357,7 +374,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=DLCARWIW
 
-[Document19]
+[Document20]
 DocumentPath=FYP_schemetics.BomDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -374,7 +391,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
 
-[Document20]
+[Document21]
 DocumentPath=FYP_schemetics.OutJob
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -391,7 +408,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
 
-[Document21]
+[Document22]
 DocumentPath=Schlib2.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -408,7 +425,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=IADQAUDM
 
-[Document22]
+[Document23]
 DocumentPath=PcbLib2.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -425,7 +442,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=NUUUMEDB
 
-[Document23]
+[Document24]
 DocumentPath=Schlib3.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -442,7 +459,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=NAIPUXUB
 
-[Document24]
+[Document25]
 DocumentPath=PcbLib3.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
