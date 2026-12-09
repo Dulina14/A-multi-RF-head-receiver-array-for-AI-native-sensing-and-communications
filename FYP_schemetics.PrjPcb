@@ -86,7 +86,7 @@ GenerateClassCluster=0
 DocumentUniqueId=QRHWPJHA
 
 [Document3]
-DocumentPath=Schlib1.SchLib
+DocumentPath=Schlib_Agrajith.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -103,7 +103,7 @@ GenerateClassCluster=0
 DocumentUniqueId=MHTRZSDC
 
 [Document4]
-DocumentPath=PcbLib1.PcbLib
+DocumentPath=PcbLib_Agrajtih.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
